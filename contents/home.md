@@ -12,8 +12,7 @@ M.E., Information and Communication Engineering, China University of Petroleum (
 
 ### Service
 Executive Member of the Pervasive Computing Technical Committee, CCF (CCF 普适计算专委执行委员).\
-Reviewer for leading journals including IEEE TMC(IEEE Transactions on Mobile Computing), T-ASE(IEEE Transactions on Automation Science and Engineering), TSG(IEEE Transactions on Smart Grid)
-
+Reviewer for leading journals including Ubicomp/IMWUT, IEEE TMC, IEEE T-ASE, IEEE TSG.
 #### Research Interests
 Pervasive Computing, Wireless Sensing and Mobile Computing,  RFID Sensing, Backscatter Sensing 
 

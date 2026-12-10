@@ -1,5 +1,9 @@
 #### Published
 
+- Zhongkang Qiao, Chuyu Wang, <strong>Shiyuan Ma</strong>, Sanglu Lu, Lei Xie. RF-IPose3D: Enabling Joint-Level 3D Hand Pose Reconstruction via Enhancing the Spatio-Temporal-Spectral Resolution of RFID. Accepted to appear in Proceeding of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (2027) .
+<span style="color: red; font-weight: bold;">(UbiComp, CCF A)</span>
+[[Paper]](https://doi.org/10.1016/)
+
 - <strong>Shiyuan Ma</strong>, Lei Xie*, Hexiang Yu, Zhongkang Qiao, Long Fan, Chuyu Wang. Mutcouple-tag: A New Paradigm for Interface Design of RFID-based Sensing Mechanism via Mutual Inductance Coupling. Accepted to appear In Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (2026).
 <span style="color: red; font-weight: bold;">(UbiComp, CCF A)</span>
 [[Paper]](https://doi.org/)
@@ -11,6 +15,7 @@
 - Long Fan, Lei Xie*, <strong>Shiyuan Ma</strong>, Jingyi Ning, Chuyu Wang, Wenhui Zhou, and Jun Luo. CoSense: Bridging Real-Time Performance and Fine-Grained Detail in mmWave Sensing. Accepted to appear In Proceeding of IEEE Transactions on Mobile Computing (2026).
 <span style="color: red; font-weight: bold;">(TMC, CCF A)</span>
 [[Paper]](https://doi.org/10.1109/TMC.2026.3666723)
+
 
 - <strong>Shiyuan Ma</strong>, Lei Xie*, Chuyu Wang, Wei Wang, Yu He, and Sanglu Lu. RF-Gaussmeter: Noninvasive uT-level Magnetic Field Sensing using TMR-based RFID Tag. Accepted to appear In Proceeding of IEEE International Conference on Computer Communications 2026. 
 <span style="color: red; font-weight: bold;">(INFOCOM, CCF A)</span>
